@@ -1,0 +1,4 @@
+2025-11-08 21:38:56,528 - INFO - Using MockClient (dry-run).
+2025-11-08 21:38:56,529 - INFO - DRY-RUN: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2025-11-08 21:39:03,984 - INFO - Using MockClient (dry-run).
+2025-11-08 21:39:03,986 - INFO - DRY-RUN: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.001, 'price': 60000.0, 'timeInForce': 'GTC'}
